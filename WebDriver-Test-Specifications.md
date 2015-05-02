@@ -28,17 +28,18 @@
         * should redirect you to the classes page
 
 ### CLASSES PAGE ###
-* once on the classes page
-    * it should have content
-    * clicking links should redirect you appropriately
-* when the user clicks add a class
-    * the form should be displayed (screenshot)
-* when the user fills out the add a class form
-    * with valid information
-        * it should create the class and add the user to it
-        * it should add the class to available class links
-    * with invalid information
-        * it should display an error
+* given that you're logged in
+    * once on the classes page
+        * it should have content
+        * clicking links should redirect you appropriately
+    * when the user clicks add a class
+        * the form should be displayed (screenshot)
+    * when the user fills out the add a class form
+        * with valid information
+            * it should create the class and add the user to it
+            * it should add the class to available class links
+        * with invalid information
+            * it should display an error
 
 ### CLASSROOM PAGE ###
 * once on the classroom page
