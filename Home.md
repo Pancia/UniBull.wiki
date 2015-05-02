@@ -1,8 +1,9 @@
 # **Install me**
-* [autobuild - nodemon](https://github.com/remy/nodemon#nodemon)
+* [autobuild - nodemon](https://github.com/remy/nodemon#nodemon) => `npm install nodemon -g`
 * [linter - eslint](http://eslint.org/) => `npm install eslint -g`
-* [testing - mocha](http://mochajs.org/#installation)
 * [database - postgres](http://postgresapp.com/)
+* [testing - selenium server](http://www.seleniumhq.org/download/)
+* [testing - phantomjs server](http://phantomjs.org/download.html) NOTE: if on OSX and it fails try [this](http://stackoverflow.com/questions/28267809/phantomjs-getting-killed-9-for-anything-im-trying)
 
 # **Links for later**
 ## Learn node.js
