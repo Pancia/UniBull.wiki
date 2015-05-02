@@ -1,8 +1,3 @@
-## **Wiki Links**
-* [Server DataTypes](Server DataTypes)
-* [Server Endpoints](Server Endpoints)
-* [Server Test Specifications](Server Test Specifications)
-* [WebDriver Test Specifications](WebDriver Test Specifications)
 # **Install me**
 * [autobuild - nodemon](https://github.com/remy/nodemon#nodemon)
 * [linter - eslint](http://eslint.org/) => `npm install eslint -g`
