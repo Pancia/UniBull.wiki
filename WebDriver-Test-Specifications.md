@@ -20,20 +20,20 @@
     * with invalid information
         * it should display an error
 
-### HOME PAGE ###
-* once on the home page
+### √ HOME PAGE ###
+* √ once on the home page
     * it should have content
-* when the user wants to go to a different page
+* √ when the user wants to go to a different page
     * clicking on the classes button
         * should redirect you to the classes page
 
 ### CLASSES PAGE ###
 * given that you're logged in
-    * once on the classes page
+    * √ once on the classes page
         * it should have content
         * clicking links should redirect you appropriately
-    * when the user clicks add a class
-        * the form should be displayed (screenshot)
+    * √ when the user clicks add a class
+        * the form should be displayed
     * when the user fills out the add a class form
         * with valid information
             * it should create the class and add the user to it
