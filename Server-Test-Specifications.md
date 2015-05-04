@@ -38,7 +38,7 @@
     * with required info
         * √ should add reply to thread's replies
         * should return {action: "refresh"}
-        * should add reply to user's submissions
+        * √ should add reply to user's submissions
     * without required info
         * should return an error
 * given that you are not enrolled
