@@ -1,13 +1,14 @@
-#SERVER REST ENDPOINTS:
-POST : P, GET : G, PUT : U, DELETE : D
+## Legend
+P => POST, G => GET
 
-userID : "server generated, unique ID, per session"
+`varID` => var identifier, currently just title or username
 
-get value of variable x `$x`
+`$x` => get value of x
 
-":sym" `{sym : $sym}`
+`:sym` => `{sym : $sym}`
+
+## Endpoint list
 ```
-#!text
 User Stuff:
 √   P - Authenticate 
         /user/login?:username&:password
