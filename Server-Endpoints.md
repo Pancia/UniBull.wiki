@@ -24,9 +24,9 @@ User Stuff:
     G - Bookmarks
         /user/:userID/bookmarks?[:classID]
         => [#Bookmarks]
-    G - Public User Info
+√   G - Public User Info
         /user/:userID
-        => {:username, :name, :picture, :classes, :threads, :replies}
+        => {:username, :email, :classes, :threads, :replies}
 
 Thread:
 √   G - All Threads
