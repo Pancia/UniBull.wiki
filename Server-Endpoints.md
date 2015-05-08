@@ -73,7 +73,7 @@ Reply:
     G - Thread Info #TODO why is this necessary?
         /class/:classID/thread/:threadID
         => Thread
-    P - Reply To
+√   P - Reply To
         /class/:classID/thread/:threadID/reply
         /class/:classID/thread/:threadID/reply/:replyID/reply
         => {:replies, :action}
