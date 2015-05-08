@@ -1,3 +1,8 @@
+# **TODO (by 5/11)**
+* Menu 
+* Replies to replies
+* Viewing all replies
+
 # **Install me**
 * [autobuild - nodemon](https://github.com/remy/nodemon#nodemon) => `npm install nodemon -g`
 * [linter - eslint](http://eslint.org/) => `npm install eslint -g`
