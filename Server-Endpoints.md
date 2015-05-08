@@ -67,6 +67,9 @@ Classes:
         => {:class, :redirect}
 
 Reply:
+    G - All Replies
+        /class/:classID/thread/:threadID/all
+        => {:replies}
     P - Star Reply
         /class/:classID/thread/:threadID/reply/:replyID/star?:userID
         => ack
