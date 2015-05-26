@@ -1,4 +1,5 @@
 User Stories (Forum):
+
 As a student:
 1. I want to be able to ask questions by posting to forums
    1. Create an input text field 
@@ -15,6 +16,7 @@ As a student:
 
 
 As a professor:
+
 1. I want to be able to reply to posts and answer questions (highlighted as professor’s post)
    1. Create a reply button
    2. Create an input text field 
@@ -25,6 +27,7 @@ As a professor:
 
 
 As a user:
+
 1. I want to be able to browse the forum.
    1. On user login, give users access to the appropriate forum for their viewing pleasure :) 
 1. I want to be able to edit or remove my posts
@@ -58,6 +61,7 @@ As a user:
 
 
 User Stories (Resources):
+
 As a user:
 1. I want to be able to upload notes/resources
    1. Add an upload document button
@@ -83,6 +87,7 @@ As a user:
 
 
 User Stories (Calendar/Sidebar):
+
 As a user:
 1. I want to be able to view upcoming events/due dates
    1. Create a calendar
