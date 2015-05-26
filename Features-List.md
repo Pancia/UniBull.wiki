@@ -1,4 +1,4 @@
-User Stories (Forum):
+**User Stories (Forum):**
 
 As a student:
 1. I want to be able to ask questions by posting to forums
@@ -60,7 +60,7 @@ As a user:
    2. Save data to user information
 
 
-User Stories (Resources):
+**User Stories (Resources):**
 
 As a user:
 1. I want to be able to upload notes/resources
@@ -86,7 +86,7 @@ As a user:
    2. Change uploading so as to require the specifying of the category 
 
 
-User Stories (Calendar/Sidebar):
+**User Stories (Calendar/Sidebar):**
 
 As a user:
 1. I want to be able to view upcoming events/due dates
