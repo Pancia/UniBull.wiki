@@ -15,16 +15,16 @@ Finish Classroom Forum
 * Rating System
 * UI Improvements
 
-Maximum Sprint Goals (in order of importance)
-Forum 
-* Saving
-* Tagging/Searching
+### Maximum Sprint Goals (in order of importance)
+* Forum 
+  * Saving
+  * Tagging/Searching
 * Dining Hall Menu
-* Comments
+  * Comments
 * Bulletin/Events (File storage still in question - host images on imgur?)
 * Forum
-* Classroom Resources (if file storage works out)
-* Upvoting
+  * Classroom Resources (if file storage works out)
+  * Upvoting
 
 Backlog
 * Forum
