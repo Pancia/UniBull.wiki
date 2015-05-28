@@ -26,7 +26,7 @@ Finish Classroom Forum
   * Classroom Resources (if file storage works out)
   * Upvoting
 
-Backlog
+### Backlog
 * Forum
 * Calendar??? (Integrate with Google Calendar)
 * Hiding inactive classes (not necessarily old)
@@ -74,7 +74,7 @@ As an Instructor:
   * Add a rating system (0-5 Stars )
   * Have clickable stars next to dining hall items
 
-### User Stories & Tasks (Maximum Sprint Goals)
+## User Stories & Tasks (Maximum Sprint Goals)
 * Forum
   * I want to be able to save posts for later
     * Add save button
