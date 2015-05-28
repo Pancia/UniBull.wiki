@@ -4,7 +4,7 @@ Anthony D’Ambrosio
 Neeraj Mallampet
 UniBull Sprint 4 Plan
 
-Minimum Sprint Goals
+### Minimum Sprint Goals
 Finish Classroom Forum
 * Sign up as Instructor or Student 
 * Replies-to-replies
@@ -33,46 +33,46 @@ Backlog
 * Dining Hall Menu
 * Notification system (i.e. this DH is serving this meal today!)
 
-User Stories & Tasks (Minimum Sprint Goals)
-Forum:
-As a user:
+## User Stories & Tasks (Minimum Sprint Goals)
+### Forum:
+* As a user:
 * I want the option of signing up as a Student or an Instructor
-* Add checkbox/dropdown to Sign Up indicating which
-* Add attribute to DB
+  * Add checkbox/dropdown to Sign Up indicating which
+  * Add attribute to DB
 * I want to be able to reply to a reply
 * I want to be able to browse the forum.
-* On user login, give users access to the appropriate forum for their viewing pleasure :) 
+  * On user login, give users access to the appropriate forum for their viewing pleasure :) 
 * I want to be able to edit or remove my posts/replies
-* Add edit button to change post content
-* Add remove/delete button to remove post
-* make a post Rest call to server and remove/change content in DB appropriately
-* Hide delete button on posts/replies that don’t belong to current user
+  * Add edit button to change post content
+  * Add remove/delete button to remove post
+  * make a post Rest call to server and remove/change content in DB appropriately
+  * Hide delete button on posts/replies that don’t belong to current user
 * I want to be able to flag content as inappropriate
-* Add report/flag button
-* Minimize content if x(%?) amount of people flag as inappropriate
-* Hide title and display message indicating flagged status
-* notify moderator/administrator so they can take appropriate action (delete, redeem, etc)
-* make a post Rest call to server and store attributes in DB appropriately
+  * Add report/flag button
+  * Minimize content if x(%?) amount of people flag as inappropriate
+    * Hide title and display message indicating flagged status
+    * notify moderator/administrator so they can take appropriate action (delete, redeem, etc)
+  * make a post Rest call to server and store attributes in DB appropriately
 
 As a Student:
 * I want to avoid having duplicate classrooms (use UUID)
-* Check if user inputted class is in DB
-* if not in DB, create a class
-* if in DB, don’t create a class and display appropriate message
+  * Check if user inputted class is in DB
+  * if not in DB, create a class
+  * if in DB, don’t create a class and display appropriate message
 
 As an Instructor:
 * I want to be able to reply to posts and answer questions (name highlighted as instructor)
-* Create a reply button
-* Create an input text field 
-* On reply button click, make a post Rest call to server and store reply in DB appropriately
+  * Create a reply button
+  * Create an input text field 
+  * On reply button click, make a post Rest call to server and store reply in DB appropriately
 * I want to be able to endorse posts as “good”
-* Create button to endorse post
-* On endorse post click, add footnote “endorsed by …” 
+  * Create button to endorse post
+  * On endorse post click, add footnote “endorsed by …” 
 
-Dining Hall Menu
+### Dining Hall Menu
 * I want to be able to rate dining hall items
-* Add a rating system (0-5 Stars )
-* Have clickable stars next to dining hall items
+  * Add a rating system (0-5 Stars )
+  * Have clickable stars next to dining hall items
 
 ### User Stories & Tasks (Maximum Sprint Goals)
 * Forum
