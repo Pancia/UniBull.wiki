@@ -99,14 +99,14 @@ Dining Hall Menu
   * I want to be able to upload and view class documents
   * I want to be able to upvote a thread or reply
 
-User Stories & Tasks (Backlog)
-Forum
-* I want to have a calendar to keep track of my daily events such as due dates, club events, etc.
-* I want the most active classes to be on my search list 
-* I want to be able to view (not edit) old forums
-* Keep old classrooms in DB
-* Remove posting functionality from old classrooms
+### User Stories & Tasks (Backlog)
+* Forum
+  * I want to have a calendar to keep track of my daily events such as due dates, club events, etc.
+  * I want the most active classes to be on my search list 
+  * I want to be able to view (not edit) old forums
+  * Keep old classrooms in DB
+  * Remove posting functionality from old classrooms
+* Dining Hall Menu
+  * I want to be notified when my favorite meal is being served at the dining hall
+  * I want to be able to tell if it’s a special menu, eg: if it’s meatless monday
 
-Dining Hall Menu
-* I want to be notified when my favorite meal is being served at the dining hall
-* I want to be able to tell if it’s a special menu, eg: if it’s meatless monday
