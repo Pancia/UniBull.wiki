@@ -74,29 +74,27 @@ Dining Hall Menu
 * Add a rating system (0-5 Stars )
 * Have clickable stars next to dining hall items
 
-User Stories & Tasks (Maximum Sprint Goals)
-Forum
-* I want to be able to save posts for later
-* Add save button
-* Store post ID’s in user’s saved list
-* Show saved posts in user’s profile
-* I want to be able to search posts by title/content/tags
-* Add search bar
-* Add syntax for searching by title/content/tags, eg:
-* “#tag1 #tag2” OR “tag:asdf tag:fdsa”
-* “$title” OR “title:asdf”
-* “content”
-
-Dining Hall Menu
-* I want to be able to leave comments on food items
-* Show comment box button/box for each item
-* Separate comments by dining hall (as each dining hall may cook or prepare the same “item” differently)
-
-Bulletin
-* I want to have a place where I can upload and view events near me
-  * Create bulletin page
-  * Add upload form
-  * Bulletin REST endpoints
+### User Stories & Tasks (Maximum Sprint Goals)
+* Forum
+  * I want to be able to save posts for later
+    * Add save button
+    * Store post ID’s in user’s saved list
+    * Show saved posts in user’s profile
+  * I want to be able to search posts by title/content/tags
+    * Add search bar
+    * Add syntax for searching by title/content/tags, eg:
+      * “#tag1 #tag2” OR “tag:asdf tag:fdsa”
+      * “$title” OR “title:asdf”
+      * “content”
+* Dining Hall Menu
+  * I want to be able to leave comments on food items
+    * Show comment box button/box for each item
+    * Separate comments by dining hall (as each dining hall may cook or prepare the same “item” differently)
+* Bulletin
+  * I want to have a place where I can upload and view events near me
+    * Create bulletin page
+    * Add upload form
+    * Bulletin REST endpoints
 
 Forum
 * I want to be able to upload and view class documents
