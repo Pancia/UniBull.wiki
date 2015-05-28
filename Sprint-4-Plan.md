@@ -95,10 +95,9 @@ Dining Hall Menu
     * Create bulletin page
     * Add upload form
     * Bulletin REST endpoints
-
-Forum
-* I want to be able to upload and view class documents
-* I want to be able to upvote a thread or reply
+* Forum
+  * I want to be able to upload and view class documents
+  * I want to be able to upvote a thread or reply
 
 User Stories & Tasks (Backlog)
 Forum
