@@ -60,6 +60,9 @@
     editing a thread in a class
       that you created
         should edit the content of the thread
+    deleting a thread in a class
+      that you created
+        should remove the thread from the class
 
   testing user endpoints
     without authentication
