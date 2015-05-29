@@ -53,6 +53,13 @@ Thread:
     G - Search Threads
         /class/:classID/search?#TODO...
         => [#Thread]
+    P - Edit Thread
+        /class/:classID/thread/:threadID/edit
+        + #Thread
+        => {:thread}
+    P - Delete Thread
+        /class/:classID/thread/:threadID/delete
+        => ack
 
 Classes:
 √   G - Get all Classes
@@ -83,6 +90,13 @@ Reply:
     P - Endorse
         /class/:classID/thread/:threadID/endorse?:userID
         /class/:classID/thread/:threadID/reply/:replyID/endorse?:userID
+        => ack
+    P - Edit Reply
+        /class/:classID/thread/:threadID/reply/:replyID/edit
+        + #Reply
+        => {:reply}
+    P - Delete Reply
+        /class/:classID/thread/:threadID/reply/:replyID/delete
         => ack
 
 Class Resources:
