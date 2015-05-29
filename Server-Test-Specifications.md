@@ -57,6 +57,9 @@
         ✓ should return an error
     viewing all threads in a class
       ✓ should return a list of all the threads in the class
+    editing a thread in a class
+      that you created
+        should edit the content of the thread
 
   testing user endpoints
     without authentication
