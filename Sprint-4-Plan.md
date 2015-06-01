@@ -27,8 +27,9 @@ Finish Classroom Forum
 
 ### Backlog
 * Forum
-* Calendar??? (Integrate with Google Calendar)
-* Hiding inactive classes (not necessarily old)
+  * Calendar (GCal?)
+  * Active classes on search list (or a tag for old)
+  * Able to view (but not post) old forums
 * Dining Hall Menu
 * Notification system (i.e. this DH is serving this meal today!)
 
