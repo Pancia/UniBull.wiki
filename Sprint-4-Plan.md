@@ -11,8 +11,7 @@ Finish Classroom Forum
 * Edit or Delete
 * Endorsing
 * Flagging
-* Dining Hall Menu
-* Rating System
+* Dining Hall Menu - Rating System
 * UI Improvements
 
 ### Maximum Sprint Goals (in order of importance)
