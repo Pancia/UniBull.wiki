@@ -53,11 +53,11 @@ Thread:
     G - Search Threads
         /class/:classID/search?#TODO...
         => [#Thread]
-    P - Edit Thread
+√   P - Edit Thread
         /class/:classID/thread/:threadID/edit
         + #Thread
         => {:thread}
-    P - Delete Thread
+√   P - Delete Thread
         /class/:classID/thread/:threadID/delete
         => ack
 
@@ -91,11 +91,11 @@ Reply:
         /class/:classID/thread/:threadID/endorse?:userID
         /class/:classID/thread/:threadID/reply/:replyID/endorse?:userID
         => ack
-    P - Edit Reply
+√   P - Edit Reply
         /class/:classID/thread/:threadID/reply/:replyID/edit
         + #Reply
         => {:reply}
-    P - Delete Reply
+√   P - Delete Reply
         /class/:classID/thread/:threadID/reply/:replyID/delete
         => ack
 
