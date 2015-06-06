@@ -80,6 +80,8 @@ Reply:
     P - Star Reply
         /class/:classID/thread/:threadID/reply/:replyID/star?:userID
         => ack
+    P - Flag Reply
+        /class/:classID/thread/:threadID/reply/:replyID/flag
     G - Thread Info #TODO why is this necessary?
         /class/:classID/thread/:threadID
         => Thread
