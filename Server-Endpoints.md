@@ -1,5 +1,4 @@
 ## Legend
-P => POST, G => GET
 
 `varID` => var identifier, currently just title or username
 
@@ -10,102 +9,102 @@ P => POST, G => GET
 ## Endpoint list
 ```
 User Stuff:
-√   P - Authenticate 
+√   POST - Authenticate 
         /user/login?:username&:password
         => userID
-√   P - SignUp
+√   POST - SignUp
         /user/signup?:username&:password&:email
         => userID
-√   P - Log Out
+√   POST - Log Out
         /user/:userID/logout
         => userID
-√   P - Join Class
+√   POST - Join Class
         /user/:userID/joinClass?:classID
         => {:redirect, :classes}
-    G - Bookmarks
+    GET - Bookmarks
         /user/:userID/bookmarks?[:classID]
         => [#Bookmarks]
-√   G - Public User Info
+√   GET - Public User Info
         /user/:userID
         => {:username, :email, :classes, :threads, :replies}
 
 Thread:
-√   G - All Threads
+√   GET - All Threads
         /class/:classID/all
         => {:threads}
-    G - Thread, default mode is preview
+    GET - Thread, default mode is preview
         /class/:classID/thread/:threadID?mode=(preview|expanded|full)
         => [(Preview
-    P - Star Thread
+    POST - Star Thread
         /class/:classID/thread/:threadID/star?:userID
         => ack
-    P - Flag Thread
+√   POST - Flag Thread
         /class/:classID/thread/:threadID/flag
         + {:msg, #TODO...}
         => ack
-    G - Class Details
+    GET - Class Details
         /class/:classID/info
         => {:instructor, :TAs}
-√   P - Create Thread
+√   POST - Create Thread
         /class/:classID/submit
         + {:title, :content}
         => {:threads, :action}
-    G - Search Threads
+    GET - Search Threads
         /class/:classID/search?#TODO...
         => [#Thread]
-√   P - Edit Thread
+√   PUT - Edit Thread
         /class/:classID/thread/:threadID/edit
         + #Thread
         => {:thread}
-√   P - Delete Thread
+√   DELETE - Delete Thread
         /class/:classID/thread/:threadID/delete
         => ack
 
 Classes:
-√   G - Get all Classes
+√   GET - Get all Classes
         /class/
         => {:classes}
-    G - Search Classes
+    GET - Search Classes
         /class/search?#TODO...
         => [#Class] #TODO maybe #MinClass
-√   P - Create Class
+√   POST - Create Class
         /class/create
         + {:title, :info, :school}
         => {:class, :redirect}
 
 Reply:
-    G - All Replies
+    GET - All Replies
         /class/:classID/thread/:threadID/all
         => {:replies}
-    P - Star Reply
+    POST - Star Reply
         /class/:classID/thread/:threadID/reply/:replyID/star?:userID
         => ack
-    P - Flag Reply
+√   POST - Flag Reply
         /class/:classID/thread/:threadID/reply/:replyID/flag
-    G - Thread Info #TODO why is this necessary?
+    GET - Thread Info #TODO why is this necessary?
         /class/:classID/thread/:threadID
         => Thread
-√   P - Reply To
+√   POST - Reply To
         /class/:classID/thread/:threadID/reply
         /class/:classID/thread/:threadID/reply/:replyID/reply
         => {:replies, :action}
-    P - Endorse
+    POST - Endorse
         /class/:classID/thread/:threadID/endorse?:userID
         /class/:classID/thread/:threadID/reply/:replyID/endorse?:userID
         => ack
-√   P - Edit Reply
+√   PUT - Edit Reply
         /class/:classID/thread/:threadID/reply/:replyID/edit
         + #Reply
         => {:reply}
-√   P - Delete Reply
+√   DELETE - Delete Reply
         /class/:classID/thread/:threadID/reply/:replyID/delete
         => ack
 
 Class Resources:
-    G - Get All Resources
+    GET - Get All Resources
         /class/:classID/resources
         => [#Resources]
-    P - Upload File
+    POST - Upload File
         /class/:classID/resources/upload?#TODO...
         + {#File}
         => ack
