@@ -6,11 +6,11 @@ UniBull Sprint 4 Plan
 
 ### Minimum Sprint Goals
 Finish Classroom Forum
-* Sign up as Instructor or Student (for email: http://www.nodemailer.com/)
-* Replies-to-replies
+* √ Sign up as Instructor or Student (for email: http://www.nodemailer.com/)
+* √ Replies-to-replies
 * Edit or Delete
 * Endorsing
-* Flagging
+* √ Flagging
 * Dining Hall Menu - Rating System
 * UI Improvements
 
