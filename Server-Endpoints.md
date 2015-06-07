@@ -42,6 +42,9 @@ Thread:
         /class/:classID/thread/:threadID/flag
         + {:msg, #TODO...}
         => ack
+    POST - Endorse Thread
+        /class/:classID/thread/:threadID/endorse?:userID
+        => ack
     GET - Class Details
         /class/:classID/info
         => {:instructor, :TAs}
@@ -88,8 +91,7 @@ Reply:
         /class/:classID/thread/:threadID/reply
         /class/:classID/thread/:threadID/reply/:replyID/reply
         => {:replies, :action}
-    POST - Endorse
-        /class/:classID/thread/:threadID/endorse?:userID
+    POST - Endorse Reply
         /class/:classID/thread/:threadID/reply/:replyID/endorse?:userID
         => ack
 √   PUT - Edit Reply
