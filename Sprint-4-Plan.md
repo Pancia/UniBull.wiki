@@ -16,6 +16,7 @@ Finish Classroom Forum
 
 ### Maximum Sprint Goals (in order of importance)
 * Forum 
+  * Email Confirmation
   * Saving
   * Tagging/Searching
 * Dining Hall Menu
@@ -35,10 +36,11 @@ Finish Classroom Forum
 
 ## User Stories & Tasks (Minimum Sprint Goals)
 ### Forum:
-* As a user:
+As a user:
 * I want the option of signing up as a Student or an Instructor
   * Add checkbox/dropdown to Sign Up indicating which
-  * Add attribute to DB
+  * Add role attribute to DB
+  * If signing up as an instructor, send email to newaccounts.unibull@gmail.com
 * I want to be able to reply to a reply
 * I want to be able to browse the forum.
   * On user login, give users access to the appropriate forum for their viewing pleasure :) 
