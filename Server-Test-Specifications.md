@@ -8,6 +8,7 @@
         * should return an error
 * given that you are not enrolled
     * should return an error
+
 ### TODO: flagging a thread/reply ###
 * given that you are enrolled
     * with required info (reason for flagging)
