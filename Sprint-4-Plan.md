@@ -1,8 +1,10 @@
-May 28 - June 7
+**May 28 - June 7**
+
 Evan Hughes
 Anthony D’Ambrosio
 Neeraj Mallampet
-UniBull Sprint 4 Plan
+
+# UNiBULL Sprint 4 Plan
 
 ### Minimum Sprint Goals
 Finish Classroom Forum
